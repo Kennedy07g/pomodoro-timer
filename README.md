@@ -2,7 +2,7 @@
 
 A clean, lightweight Pomodoro timer built with plain HTML, CSS and JavaScript. No frameworks, no build step, just open `index.html`.
 
-**Live demo:** https://YOUR-USERNAME.github.io/pomodoro-timer/
+**Live demo:** https://kennedy07g.github.io/pomodoro-timer/
 
 ![Pomodoro Timer screenshot](screenshot.png)
 
@@ -17,7 +17,7 @@ A clean, lightweight Pomodoro timer built with plain HTML, CSS and JavaScript. N
 ## Run it locally
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/pomodoro-timer.git
+git clone https://github.com/Kennedy07g/pomodoro-timer.git
 cd pomodoro-timer
 ```
 
