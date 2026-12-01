@@ -29,14 +29,6 @@ Then open `index.html` in any browser.
 - `style.css` — styling for the card, mode tabs, countdown, and buttons
 - `script.js` — countdown logic, mode switching, and tab title updates
 
-## What I practiced
-
-- Separating HTML, CSS, and JavaScript across files
-- DOM selection and event handling
-- `setInterval` / `clearInterval` for timing
-- String formatting with `padStart`
-- CSS Grid and Flexbox for layout
-
 ## Roadmap
 
 - [ ] Sound when the timer ends
