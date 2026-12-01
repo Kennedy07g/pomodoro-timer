@@ -23,8 +23,15 @@ cd pomodoro-timer
 
 Then open `index.html` in any browser.
 
+## Project structure
+
+- `index.html` — page markup and timer layout
+- `style.css` — styling for the card, mode tabs, countdown, and buttons
+- `script.js` — countdown logic, mode switching, and tab title updates
+
 ## What I practiced
 
+- Separating HTML, CSS, and JavaScript across files
 - DOM selection and event handling
 - `setInterval` / `clearInterval` for timing
 - String formatting with `padStart`
